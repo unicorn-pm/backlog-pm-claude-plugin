@@ -26,6 +26,6 @@ Each connection is one account in one workspace. For another workspace or accoun
 
 ## Links
 
-[Documentation](https://docs.backlog.pm/mcp) · [Privacy policy](https://unicorn.pm/privacy/) · [Terms](https://backlog.pm/terms/) · Support: contact@backlog.pm
+[Documentation](https://docs.backlog.pm/mcp) · [Privacy statement](https://backlog.pm/privacy/) · [Terms](https://backlog.pm/terms/) · Support: contact@backlog.pm
 
 This repository is generated from the Backlog.pm application; changes made here are overwritten.

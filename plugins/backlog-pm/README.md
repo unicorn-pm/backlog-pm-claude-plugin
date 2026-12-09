@@ -26,4 +26,4 @@ Each connection is one account in one workspace. To use another account or works
 
 In Backlog.pm, Account settings › MCP server lists every connected client with Revoke. In Claude Code, `/mcp` › the server › Clear authentication.
 
-Documentation: https://docs.backlog.pm/mcp · Privacy: https://unicorn.pm/privacy/ · Terms: https://backlog.pm/terms/
+Documentation: https://docs.backlog.pm/mcp · Privacy: https://backlog.pm/privacy/ · Terms: https://backlog.pm/terms/
