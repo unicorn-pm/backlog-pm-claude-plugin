@@ -12,7 +12,7 @@
       "homepage": "https://backlog.pm/",
       "name": "backlog-pm",
       "source": "./plugins/backlog-pm",
-      "version": "1.0.3"
+      "version": "1.0.4"
     }
   ]
 }

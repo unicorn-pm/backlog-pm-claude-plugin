@@ -20,6 +20,16 @@ The first time Claude uses Backlog.pm, your browser opens to sign in and approve
 - Connects to one remote server, https://mcp.backlog.pm/mcp, run by Backlog.pm. Everything Claude reads or changes goes through it, as you, with your role's permissions, and every change is recorded in the work item's history.
 - Ships Markdown skills only. It runs no scripts or programs on your computer and sends nothing anywhere else.
 
+## What the server's tools can do
+
+Besides reading, the server's tools change things in Backlog.pm. Claude can only do what your own role in the workspace allows (many of the actions below need an Admin or the Owner), every change is recorded in the item's history as made through MCP, and every tool is marked read-only or destructive so Claude can ask you before a change. A workspace's Owner can switch MCP off at any time.
+
+- **Send messages.** Replying to a support request emails your answer to the customer, and logging a request for a customer sends them a confirmation email. Sending a wiki page to colleagues, @mentioning someone in a comment and assigning work notify those people in Backlog.pm and by email. Inviting people to the workspace emails them an invitation.
+- **Publish.** Publish web pages, wikis, documents and spreadsheets as artifacts, share them with spaces, people or the whole workspace, and turn on an artifact's public link, which anyone who has the link can open.
+- **Delete.** Delete work items (with their sub-items), releases, roadmap milestones, sprints and Kanban groups, board columns, wiki sections, artifacts and artifact folders, your own comments, files, labels, roles, portfolios and issue schemes; archive spaces and wiki pages. Deleted work items and artifacts can't be brought back.
+- **Change access.** Invite people, change their role or remove them from the workspace; change what each role may do; add, re-role or remove members of team and support spaces; share or unshare artifacts, wikis and folders; give or take away customers' access to a help centre and change its access rules and custom domain.
+- **Pay.** Nothing. No tool charges, pays or moves money, and billing can't be reached through MCP.
+
 ## Several accounts
 
 Each connection is one account in one workspace. For another workspace or account, install that workspace's own connection from its Account settings › MCP server page, or in Claude Code run `/backlog-pm:add-account`.
