@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "backlog": {
+      "type": "http",
+      "url": "https://mcp.backlog.pm/mcp"
+    }
+  }
+}

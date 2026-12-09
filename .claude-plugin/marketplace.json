@@ -1,0 +1,18 @@
+{
+  "description": "The Backlog.pm plugin for Claude.",
+  "name": "backlog-pm",
+  "owner": {
+    "name": "Backlog.pm"
+  },
+  "plugins": [
+    {
+      "category": "productivity",
+      "description": "Work with Backlog.pm from Claude: your work items, sprints, boards, releases, roadmap, wikis, documents and support requests, with exactly your own rights. Sign in once in the browser; there is no token to copy.",
+      "displayName": "Backlog.pm",
+      "homepage": "https://docs.backlog.pm/mcp",
+      "name": "backlog-pm",
+      "source": "./plugins/backlog-pm",
+      "version": "1.0.0"
+    }
+  ]
+}
