@@ -1,7 +1,7 @@
 {
   "name": "backlog-pm",
   "displayName": "Backlog.pm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work with Backlog.pm from Claude: your work items, sprints, boards, releases, roadmap, wikis, documents and support requests, with exactly your own rights. Sign in once in the browser; there is no token to copy.",
   "author": { "name": "Backlog.pm", "url": "https://backlog.pm" },
   "homepage": "https://docs.backlog.pm/mcp",
@@ -10,6 +10,6 @@
   "termsOfServiceUrl": "https://backlog.pm/terms/",
   "repository": "https://github.com/unicorn-pm/backlog-pm-claude-plugin",
   "license": "MIT",
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["backlog", "issues", "sprints", "kanban", "roadmap", "wiki", "support", "project management", "mcp"]
 }
