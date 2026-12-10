@@ -1,9 +1,9 @@
 {
   "name": "backlog-pm",
-  "displayName": "Backlog.pm",
-  "version": "1.0.5",
-  "description": "Work with Backlog.pm from Claude: your work items, sprints, boards, releases, roadmap, wikis, documents and support requests, with exactly your own rights. Sign in once in the browser; there is no token to copy.",
-  "author": { "name": "Backlog.pm", "url": "https://backlog.pm" },
+  "displayName": "Backlog PM",
+  "version": "1.0.6",
+  "description": "Work with Backlog PM from Claude: your work items, sprints, boards, releases, roadmap, wikis, documents and support requests, with exactly your own rights. Sign in once in the browser; there is nothing to copy or paste.",
+  "author": { "name": "Backlog PM", "url": "https://backlog.pm" },
   "homepage": "https://backlog.pm/",
   "documentationUrl": "https://docs.backlog.pm/mcp",
   "privacyPolicyUrl": "https://backlog.pm/privacy/",

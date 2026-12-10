@@ -1,18 +1,18 @@
 {
-  "description": "The Backlog.pm plugin for Claude.",
+  "description": "The Backlog PM plugin for Claude.",
   "name": "backlog-pm",
   "owner": {
-    "name": "Backlog.pm"
+    "name": "Backlog PM"
   },
   "plugins": [
     {
       "category": "productivity",
-      "description": "Work with Backlog.pm from Claude: your work items, sprints, boards, releases, roadmap, wikis, documents and support requests, with exactly your own rights. Sign in once in the browser; there is no token to copy.",
-      "displayName": "Backlog.pm",
+      "description": "Work with Backlog PM from Claude: your work items, sprints, boards, releases, roadmap, wikis, documents and support requests, with exactly your own rights. Sign in once in the browser; there is nothing to copy or paste.",
+      "displayName": "Backlog PM",
       "homepage": "https://backlog.pm/",
       "name": "backlog-pm",
       "source": "./plugins/backlog-pm",
-      "version": "1.0.5"
+      "version": "1.0.6"
     }
   ]
 }

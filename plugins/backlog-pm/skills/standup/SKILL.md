@@ -1,9 +1,9 @@
 ---
 name: standup
-description: Prepare your stand-up from Backlog.pm - what you did, what's next and what blocks you.
+description: Prepare your stand-up from Backlog PM - what you did, what's next and what blocks you.
 ---
 
-Prepare my stand-up from Backlog.pm.
+Prepare my stand-up from Backlog PM.
 
 1. Call `my_work` for my open work, and `list_changes` since yesterday morning for what I did (the changes made by me).
 2. Answer in three short parts:

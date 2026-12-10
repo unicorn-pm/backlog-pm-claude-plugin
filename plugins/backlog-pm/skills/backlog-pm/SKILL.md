@@ -1,15 +1,15 @@
 ---
 name: backlog-pm
-description: How to work in Backlog.pm through its MCP tools (work items, sprints, boards, releases, roadmap, wikis, documents, spreadsheets and support requests). Use whenever the person mentions Backlog.pm, a work item key such as UPM-142, their backlog, sprint, board, release, wiki or support tickets.
+description: How to work in Backlog PM through its MCP tools (work items, sprints, boards, releases, roadmap, wikis, documents, spreadsheets and support requests). Use whenever the person mentions Backlog PM, a work item key such as UPM-142, their backlog, sprint, board, release, wiki or support tickets.
 ---
 
-# Working in Backlog.pm
+# Working in Backlog PM
 
-The Backlog.pm tools act as the person who connected, with exactly their role's rights, in every space they can see. Nothing here bypasses those rights: a refusal means they can't do it in the app either.
+The Backlog PM tools act as the person who connected, with exactly their role's rights, in every space they can see. These tools never go beyond those rights: a refusal means they can't do it in the app either.
 
 ## Which connection
 
-Each Backlog.pm connection belongs to one account in one workspace. The server's instructions name it ("This connection acts as … in the workspace …"), and `describe_workspace` answers the workspace (`workspace.subdomain`) and marks the person (`people[].you`).
+Each Backlog PM connection belongs to one account in one workspace. The server's instructions name it ("This connection acts as … in the workspace …"), and `describe_workspace` names the workspace and marks the person as `you`.
 
 - With one connection, use it.
 - With several (other workspaces, or another email in the same one), pick the one the person means: by the workspace they name, a key's prefix (keys belong to one workspace), or the space. When it isn't clear, ask before you read or change anything; never copy data from one workspace into another unasked.
@@ -17,7 +17,7 @@ Each Backlog.pm connection belongs to one account in one workspace. The server's
 
 ## Before anything else
 
-1. Call `describe_workspace` once per conversation: spaces with their issue types or statuses, labels, priorities, link kinds and people. Use those exact names in later calls.
+1. Call `describe_workspace` once per conversation: spaces with their issue types or statuses, labels, priorities, relation kinds and people. Use those exact names in later calls.
 2. For "what's going on" questions start with `whats_new` (what changed since this person last asked) or `my_work` (their open work, flagged overdue, blocked or due soon).
 
 ## Reading

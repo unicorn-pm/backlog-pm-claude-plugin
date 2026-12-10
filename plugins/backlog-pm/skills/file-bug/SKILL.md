@@ -1,10 +1,10 @@
 ---
 name: file-bug
-description: File a bug in Backlog.pm from a description, after checking it isn't already known.
+description: File a bug in Backlog PM from a description, after checking it isn't already known.
 argument-hint: "[what went wrong]"
 ---
 
-File the problem described with this skill as a bug in Backlog.pm.
+File the problem described with this skill as a bug in Backlog PM.
 
 1. If the description is missing or too thin to act on, ask what happened, what was expected and where.
 2. Call `find_similar` with a short title. If a match looks like the same problem, show it and ask whether to add to it instead of filing a new one.
