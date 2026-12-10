@@ -5,7 +5,7 @@ argument-hint: "[work item key, e.g. BAC-12]"
 disable-model-invocation: true
 ---
 
-Work on Backlog.pm item $ARGUMENTS in this repository.
+Work on the Backlog.pm item named with this skill, in this repository.
 
 1. Read it with `get_issue` and `include: ["comments", "history"]`. If no key was given, call `my_work` and ask which one.
 2. Sum up what is asked in a few lines, with anything unclear, and ask before going on when the item leaves real questions open.

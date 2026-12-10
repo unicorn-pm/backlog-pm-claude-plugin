@@ -32,7 +32,20 @@ Besides reading, the server's tools change things in Backlog.pm. Claude can only
 
 ## Several accounts
 
-Each connection is one account in one workspace. For another workspace or account, install that workspace's own connection from its Account settings › MCP server page, or in Claude Code run `/backlog-pm:add-account`.
+Each connection is one account in one workspace. For another workspace or account, add that workspace's own connection beside the plugin's (in Claude Code, `/backlog-pm:add-account` walks you through it):
+
+- **Claude on the web or the desktop app:** in that workspace, open Account settings › MCP server › Claude plugin, choose "Download for this workspace", then Customize › Plugins › Add › Upload plugin. It installs beside this one, named after the workspace.
+- **Claude Code:** run, in a terminal, with your own label and the workspace's subdomain:
+
+  ```
+  claude mcp add --transport http --scope user backlog-LABEL https://SUBDOMAIN.backlog.pm/mcp
+  ```
+
+  Then run `/mcp` in Claude Code, choose `backlog-LABEL`, choose Authenticate and sign in with that account. To remove it: `claude mcp remove backlog-LABEL --scope user`.
+
+## Signing out
+
+In Backlog.pm, Account settings › MCP server lists every connected client, each with Revoke. In Claude Code, `/mcp` › the server › Clear authentication.
 
 ## Links
 

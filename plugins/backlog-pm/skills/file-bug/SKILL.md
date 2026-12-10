@@ -4,7 +4,7 @@ description: File a bug in Backlog.pm from a description, after checking it isn'
 argument-hint: "[what went wrong]"
 ---
 
-File this as a bug in Backlog.pm: $ARGUMENTS
+File the problem described with this skill as a bug in Backlog.pm.
 
 1. If the description is missing or too thin to act on, ask what happened, what was expected and where.
 2. Call `find_similar` with a short title. If a match looks like the same problem, show it and ask whether to add to it instead of filing a new one.
