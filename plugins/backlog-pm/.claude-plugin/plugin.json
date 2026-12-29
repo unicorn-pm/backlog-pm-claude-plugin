@@ -1,7 +1,7 @@
 {
   "name": "backlog-pm",
   "displayName": "Backlog PM",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Work with Backlog PM from Claude: your work items, sprints, boards, releases, roadmap, wikis, documents and support requests, with exactly your own rights. Sign in once in the browser; there is nothing to copy or paste.",
   "author": { "name": "Backlog PM", "url": "https://backlog.pm" },
   "homepage": "https://backlog.pm/",

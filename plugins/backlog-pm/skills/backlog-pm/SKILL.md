@@ -1,6 +1,6 @@
 ---
 name: backlog-pm
-description: How to work in Backlog PM through its MCP tools (work items, sprints, boards, releases, roadmap, wikis, documents, spreadsheets and support requests). Use whenever the person mentions Backlog PM, a work item key such as UPM-142, their backlog, sprint, board, release, wiki or support tickets.
+description: How to work in Backlog PM through its MCP tools (work items, sprints, boards, releases, roadmap, decisions, wikis, documents, spreadsheets and support requests). Use whenever the person mentions Backlog PM, a work item key such as UPM-142, their backlog, sprint, board, release, wiki or support tickets.
 ---
 
 # Working in Backlog PM
@@ -24,7 +24,7 @@ Each Backlog PM connection belongs to one account in one workspace. The server's
 
 - One item: `get_issue` with `include: ["comments", "history"]` gives the whole picture in one call.
 - Lists are paged (`limit`, `offset`; `next_offset` is null on the last page). Narrow with filters (`status`, `assignee`, `label`, `team`, `updated_since`) instead of reading everything.
-- `search` covers spaces, work items, wiki pages and support requests.
+- `search` covers spaces, work items, decisions, wiki pages and support requests.
 
 ## Changing things
 
@@ -34,6 +34,13 @@ Each Backlog PM connection belongs to one account in one workspace. The server's
 - `update_issue` changes only the fields you pass. `update_issues` takes `dry_run` to check a batch first.
 - Made a mistake? `revert_changes` puts a work item's fields back as they were before a time.
 - Statuses: work items are todo, progress, done or closed; progress is one of the team's working statuses (their names come from `describe_workspace` or `list_board_columns`).
+
+## Decisions
+
+- A decision (`DEC-8`) is a question a person has to answer. Work linked to one that is open or in discussion is on hold and can't move forward.
+- Blocked on a choice that isn't yours? Raise it with `create_decision`, with suggested outcomes and the items that wait for it, then work on something else.
+- You can't answer, reopen or withdraw a decision: a person does that in the app.
+- `my_work` lists `decisions_to_make` (waiting for this person) and `decisions_answered` (raised for them and settled). Read the outcome with `get_decision`, pick the work up with `start_work`, then call `continue_decision`.
 
 ## Code
 

@@ -43,6 +43,10 @@ Each connection is one account in one workspace. For another workspace or accoun
 
   Then run `/mcp` in Claude Code, choose `backlog-LABEL`, choose Authenticate and sign in with that account. To remove it: `claude mcp remove backlog-LABEL --scope user`.
 
+## Publishing large artifacts
+
+A page too big to pass through the connection goes as a zip: Claude asks Backlog.pm for an upload link on `mcp.backlog.pm` and sends the file to it from its code sandbox. In the Claude app that sandbox only reaches allowed domains, so add `mcp.backlog.pm` under Settings › Capabilities (on Team and Enterprise, your Claude admin does this), then start a new chat. One entry covers every workspace.
+
 ## Signing out
 
 In Backlog.pm, Account settings › MCP server lists every connected client, each with Revoke. In Claude Code, `/mcp` › the server › Clear authentication.

@@ -9,6 +9,6 @@ Prepare my stand-up from Backlog PM.
 2. Answer in three short parts:
    - **Done since yesterday**: what I finished or moved on.
    - **Today**: from my in-progress and active-sprint items, overdue first.
-   - **Blockers**: blocked items, with the items that block them.
+   - **Blockers**: blocked items, with the items that block them, items on hold with the decision they wait for, and decisions waiting for my answer.
 
 One line per item, with its key. Nothing else.
